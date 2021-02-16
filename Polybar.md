@@ -1,18 +1,12 @@
-# Polybar
+In this section you can find everything related to the customization of polybar.
 
-In this page you can find everything related to the customization of polybar.
-
-## Table of Contents
-
-- [Polybar](#polybar)
-  - [Table of Contents](#table-of-contents)
-  - [Parameters](#parameters)
-    - [Some arguments](#some-arguments)
-  - [Modules](#modules)
-  - [Custom Bars & Modules](#custom-bars--modules)
-    - [Examples](#examples)
-      - [Custom Module Example](#custom-module-example)
-      - [Custom Bar Example](#custom-bar-example)
+- [Parameters](#parameters)
+  - [Some arguments](#some-arguments)
+- [Modules](#modules)
+- [Custom Bars & Modules](#custom-bars--modules)
+  - [Examples](#examples)
+    - [Custom Module Example](#custom-module-example)
+    - [Custom Bar Example](#custom-bar-example)
 
 ## Parameters
 
