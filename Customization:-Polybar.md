@@ -78,7 +78,7 @@ For the parameterization of modules, you can use all those that are defined on `
 
 > Example of custom module defined at `<dotfiles_dir>/custom-config/polybar/modules/custom.conf` using existing module `module/spotify`:
 
-```
+```ini
 [module/custom-spotify]
 inherit = module/spotify
 intervarl = 5
@@ -88,7 +88,7 @@ intervarl = 5
 
 > Example of custom bar defined at `<dotfiles_dir>/custom-config/polybar/polybars/custom.conf` using existing bar `bar/polybar-top`:
 
-```
+```ini
 [bar/i3-polybar-top]
 inherit = bar/polybar-top
 
