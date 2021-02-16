@@ -1,1 +1,0 @@
-Wellcome to Polybar modules!
