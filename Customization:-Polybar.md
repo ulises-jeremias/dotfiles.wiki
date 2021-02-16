@@ -24,7 +24,11 @@ There are a lot of parameters on that file that makes it possible to customize t
 
 - **`polybar.polybars`**
 
-  Defines which bars to execute, e.g: **`polybar.polybars:`**` polybar-top,polybar-bottom`
+  Defines which bars to execute, e.g: 
+  
+  ```ini
+  polybar.polybars:  polybar-top,polybar-bottom
+  ```
 
 - **`polybar.modules.<module_variable>`**
 
@@ -56,9 +60,11 @@ There are a lot of parameters on that file that makes it possible to customize t
 
 - **`polybar.<bar>.left`**, **`polybar.<bar>.center`** and **`polybar.<bar>.right`**
 
-  Used to define which modules to show in the bar `<bar> = top | bottom`.
+  Used to define which modules to show in the bar `<bar> = top | bottom`. e.g:
 
-  For example, **`polybar.top.right:`**` pkg night-mode bluetooth filesystem memory cpu temperature networkmanager-dmenu battery`
+  ```ini
+  polybar.top.right: pkg night-mode bluetooth filesystem memory cpu temperature networkmanager-dmenu battery
+  ```
 
 - **`polybar.<bar>.width`**, **`polybar.<bar>.height`**, **`polybar.<bar>.offset.y`** and **`polybar.<bar>.offset.x`**
 
