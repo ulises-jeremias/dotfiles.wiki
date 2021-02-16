@@ -60,7 +60,7 @@ There are a lot of parameters on that file that makes it possible to customize t
 
   For example, **`polybar.top.right`**`: pkg night-mode bluetooth filesystem memory cpu temperature networkmanager-dmenu battery`
 
-- **`polybar.<bar>.width`**, **`polybar.<bar>.height`**, **`polybar.<bar>.offset.`** and **`polybar.<bar>.offset.x`**
+- **`polybar.<bar>.width`**, **`polybar.<bar>.height`**, **`polybar.<bar>.offset.y`** and **`polybar.<bar>.offset.x`**
 
   Used to define bar dimensions and position.
 
