@@ -8,11 +8,11 @@ In this page you can find everything related to the customization of polybar.
   - [Table of Contents](#table-of-contents)
   - [Parameters](#parameters)
     - [Some arguments](#some-arguments)
+  - [Modules](#modules)
   - [Custom Bars & Modules](#custom-bars--modules)
     - [Examples](#examples)
       - [Custom Module Example](#custom-module-example)
       - [Custom Bar Example](#custom-bar-example)
-  - [Modules](#modules)
 
 ## Parameters
 
@@ -74,6 +74,8 @@ There are a lot of parameters on that file that makes it possible to customize t
 
   Used to define border sizes.
 
+## Modules
+
 ## Custom Bars & Modules
 
 You can also add modules and polybars in the files `<dotfiles_dir>/custom-config/polybar/modules/custom.conf` and `<dotfiles_dir>/custom-config/polybar/polybars/custom.conf`, respectively.
@@ -103,5 +105,3 @@ inherit = bar/polybar-top
 wm-restack = i3
 override-redirect = true
 ```
-
-## Modules
