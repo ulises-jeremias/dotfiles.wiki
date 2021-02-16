@@ -10,6 +10,8 @@ In this page you can find everything related to the customization of polybar.
     - [Some arguments](#some-arguments)
   - [Custom Bars & Modules](#custom-bars--modules)
     - [Examples](#examples)
+      - [Custom Module Example](#custom-module-example)
+      - [Custom Bar Example](#custom-bar-example)
   - [Modules](#modules)
 
 ## Parameters
@@ -22,15 +24,15 @@ There are a lot of parameters on that file that makes it possible to customize t
 
 - **`polybar.polybars`**
 
-  Defines which bars to execute, e.g: `polybar.polybars: polybar-top,polybar-bottom`
+  Defines which bars to execute, e.g: **`polybar.polybars`**`: polybar-top,polybar-bottom`
 
 - **`polybar.modules.<module_variable>`**
 
-  All modules arguments will be defined with the preffix `polybar.modules`. These variables will be loaded using `xrdb`.
+  All modules arguments will be defined with the preffix **`polybar.modules`**. These variables will be loaded using `xrdb`.
 
 - **`polybar.radius`**
 
-  Defines polybars radius. Defined as `5.0` by default.
+  Defines polybars radius. Defined as **`5.0`** by default.
 
 - **`polybar.modules.laptop.battery`** and **`polybar.modules.laptop.adapter`**
 
@@ -50,15 +52,15 @@ There are a lot of parameters on that file that makes it possible to customize t
 
 - **`polybar.<bar>.background`**
 
-  Used to set the background color for a bar `<bar> = top | bottom`. Defined as `#00000000` by default.
+  Used to set the background color for a bar `<bar> = top | bottom`. Defined as **`#00000000`** by default.
 
 - **`polybar.<bar>.left`**, **`polybar.<bar>.center`** and **`polybar.<bar>.right`**
 
   Used to define which modules to show in the bar `<bar> = top | bottom`.
 
-  For example, `polybar.top.right: pkg night-mode bluetooth filesystem memory cpu temperature networkmanager-dmenu battery`
+  For example, **`polybar.top.right`**`: pkg night-mode bluetooth filesystem memory cpu temperature networkmanager-dmenu battery`
 
-- **`polybar.<bar>.width**, **polybar.<bar>.height**, **polybar.<bar>.offset.** and **`polybar.<bar>.offset.x`**
+- **`polybar.<bar>.width`**, **`polybar.<bar>.height`**, **`polybar.<bar>.offset.`** and **`polybar.<bar>.offset.x`**
 
   Used to define bar dimensions and position.
 
@@ -68,15 +70,15 @@ There are a lot of parameters on that file that makes it possible to customize t
 
 ## Custom Bars & Modules
 
-You can also add modules and polybars in the files `<dotfiles_dir>/custom-config/polybar/modules/custom.conf** and **`<dotfiles_dir>/custom-config/polybar/polybars/custom.conf`, respectively.
+You can also add modules and polybars in the files `<dotfiles_dir>/custom-config/polybar/modules/custom.conf` and `<dotfiles_dir>/custom-config/polybar/polybars/custom.conf`, respectively.
 
-For the parameterization of modules, you can use all those that are defined on `<dotfiles_dir>/config/polybar/modules.conf** and **`<dotfiles_dir>/config/polybar/polybars/*`.
+For the parameterization of modules, you can use all those that are defined on `<dotfiles_dir>/config/polybar/modules.conf` and `<dotfiles_dir>/config/polybar/polybars/*`.
 
 ### Examples
 
-- **Custom Module**
+#### Custom Module Example
 
-> Example of custom module defined at `<dotfiles_dir>/custom-config/polybar/modules/custom.conf` using existing module `module/spotify`:
+Example of custom module defined at `<dotfiles_dir>/custom-config/polybar/modules/custom.conf` using existing module `module/spotify`:
 
 ```ini
 [module/custom-spotify]
@@ -84,9 +86,9 @@ inherit = module/spotify
 intervarl = 5
 ```
 
-- **Custom Bar**
+#### Custom Bar Example
 
-> Example of custom bar defined at `<dotfiles_dir>/custom-config/polybar/polybars/custom.conf` using existing bar `bar/polybar-top`:
+Example of custom bar defined at `<dotfiles_dir>/custom-config/polybar/polybars/custom.conf` using existing bar `bar/polybar-top`:
 
 ```ini
 [bar/i3-polybar-top]
