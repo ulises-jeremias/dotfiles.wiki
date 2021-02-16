@@ -19,9 +19,9 @@ Dotfile generator that allows quick configuration of different window managers i
 
 <center>
 
-<img src="https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/screen.png" align="left" width="46%" style="margin-left: 0%; margin-right: 8%">
+<img src="https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/screen.png" align="left" width="49%" style="margin-left: 0%; margin-right: 2%">
 
-<img src="https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/nvim&termite.png" width="46%" />
+<img src="https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/nvim&termite.png" width="49%" />
 
 <img src="https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/demo.gif" width="100%" style="margin-top: 15px;" />
 
