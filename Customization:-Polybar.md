@@ -2,13 +2,23 @@
 
 In this page you can find everything related to the customization of polybar.
 
+## Table of Contents
+
+- [Polybar](#polybar)
+  - [Table of Contents](#table-of-contents)
+  - [Parameters](#parameters)
+    - [Some arguments](#some-arguments)
+  - [Custom Bars & Modules](#custom-bars--modules)
+    - [Examples](#examples)
+  - [Modules](#modules)
+
 ## Parameters
 
 The polybar configuration is parameterizable. For this you can modify the parameters of the file `<dotfiles_dir>/custom-config/Xresources.d/polybar`. In case you have problems with this, you can check the default values in `<dotfiles_dir>/default-config/Xresources.d/polybar`.
 
 There are a lot of parameters on that file that makes it possible to customize the different bars to make your own setup based on all existing tools that these dotfiles provides.
 
-**Some arguments:**
+### Some arguments
 
 - `polybar.polybars`
 
