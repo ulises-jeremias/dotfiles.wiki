@@ -14,7 +14,7 @@ There are a lot of parameters on that file that makes it possible to customize t
 
 - `polybar.modules.<module_variable>`: All modules arguments will be defined with the preffix `polybar.modules`. These variables will be loaded using `xrdb`.
 
-- `polybar.radius`: Defines polybars radious. Defined as `5.0` by default.
+- `polybar.radius`: Defines polybars radius. Defined as `5.0` by default.
 
 - `polybar.modules.laptop.battery`, `polybar.modules.laptop.adapter`: Defines arguments for module batter. Use `ls -1 /sys/class/power_supply/` to set values.
 
