@@ -20,57 +20,57 @@ There are a lot of parameters on that file that makes it possible to customize t
 
 ### Some arguments
 
-- `polybar.polybars`
+- **`polybar.polybars`**
 
   Defines which bars to execute, e.g: `polybar.polybars: polybar-top,polybar-bottom`
 
-- `polybar.modules.<module_variable>`
+- **`polybar.modules.<module_variable>`**
 
   All modules arguments will be defined with the preffix `polybar.modules`. These variables will be loaded using `xrdb`.
 
-- `polybar.radius`
+- **`polybar.radius`**
 
   Defines polybars radius. Defined as `5.0` by default.
 
-- `polybar.modules.laptop.battery` and `polybar.modules.laptop.adapter`
+- **`polybar.modules.laptop.battery`** and **`polybar.modules.laptop.adapter`**
 
   Defines arguments for module batter. Use `ls -1 /sys/class/power_supply/` to set values.
 
-- `polybar.modules.wifi.iface`
+- **`polybar.modules.wifi.iface`**
 
   Wifi interface to scan wifi networks used by `module/eth`.
 
-- `polybar.modules.eth.iface`
+- **`polybar.modules.eth.iface`**
 
   Ethernet interface used by `module/wlan-description`.
 
-- `polybar.modules.backlight.card`
+- **`polybar.modules.backlight.card`**
 
   Used by backlight modules to change correct brightness. Use `ls -1 /sys/class/backlight/` to look for correct values.
 
-- `polybar.<bar>.background`
+- **`polybar.<bar>.background`**
 
   Used to set the background color for a bar `<bar> = top | bottom`. Defined as `#00000000` by default.
 
-- `polybar.<bar>.left`, `polybar.<bar>.center` and `polybar.<bar>.right`
+- **`polybar.<bar>.left`**, **`polybar.<bar>.center`** and **`polybar.<bar>.right`**
 
   Used to define which modules to show in the bar `<bar> = top | bottom`.
 
   For example, `polybar.top.right: pkg night-mode bluetooth filesystem memory cpu temperature networkmanager-dmenu battery`
 
-- `polybar.<bar>.width`, `polybar.<bar>.height`, `polybar.<bar>.offset.` and `polybar.<bar>.offset.x`
+- **`polybar.<bar>.width**, **polybar.<bar>.height**, **polybar.<bar>.offset.** and **`polybar.<bar>.offset.x`**
 
   Used to define bar dimensions and position.
 
-- `polybar.<bar>.border.top.size`, `polybar.<bar>.border.bottom.size`, `polybar.<bar>.border.right.size` and `polybar.<bar>.border.left.size`
+- **`polybar.<bar>.border.top.size`**, **`polybar.<bar>.border.bottom.size`**, **`polybar.<bar>.border.right.size`** and **`polybar.<bar>.border.left.size`**
 
-  Used to define border sizes:
+  Used to define border sizes.
 
 ## Custom Bars & Modules
 
-You can also add modules and polybars in the files `<dotfiles_dir>/custom-config/polybar/modules/custom.conf` and `<dotfiles_dir>/custom-config/polybar/polybars/custom.conf`, respectively.
+You can also add modules and polybars in the files `<dotfiles_dir>/custom-config/polybar/modules/custom.conf** and **`<dotfiles_dir>/custom-config/polybar/polybars/custom.conf`, respectively.
 
-For the parameterization of modules, you can use all those that are defined on `<dotfiles_dir>/config/polybar/modules.conf` and `<dotfiles_dir>/config/polybar/polybars/*`.
+For the parameterization of modules, you can use all those that are defined on `<dotfiles_dir>/config/polybar/modules.conf** and **`<dotfiles_dir>/config/polybar/polybars/*`.
 
 ### Examples
 
