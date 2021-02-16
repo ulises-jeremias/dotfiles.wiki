@@ -5,9 +5,10 @@
     - [Openbox](./Openbox)
   - Common Apps
     - [Polybar](./Polybar)
-      - [Parameters](./Polybar#parameters)
-      - [Modules](./Polybar#modules)
-      - [Custom Bars & Modules](./Polybar#custom-bars--modules)
+      - [Parameters](#parameters)
+      - [Modules](#modules)
+      - [Custom Bars & Modules](#custom-bars--modules)
     - [Zsh](./Zsh)
+    - [Zsh + Power Level 10k](#zsh-power-level-10k)
   - 📚 [Misc Customization](./Misc-Customization)
 - 🧪 [Testing](./Testing)
