@@ -63,7 +63,7 @@ There are a lot of parameters on that file that makes it possible to customize t
   Used to define which modules to show in the bar `<bar> = top | bottom`. e.g:
 
   ```ini
-  polybar.top.right: pkg night-mode bluetooth filesystem memory cpu temperature networkmanager-dmenu battery
+  polybar.top.right: pkg night-mode bluetooth networkmanager-dmenu
   ```
 
 - **`polybar.<bar>.width`**, **`polybar.<bar>.height`**, **`polybar.<bar>.offset.y`** and **`polybar.<bar>.offset.x`**
