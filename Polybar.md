@@ -80,12 +80,29 @@ For the parameterization of modules, you can use all those that are defined on `
 
 #### Custom Module Example
 
-Example of custom module defined at `<dotfiles_dir>/custom-config/polybar/modules/custom.conf` using existing module `module/spotify`:
+Example of custom modules defined at `<dotfiles_dir>/custom-config/polybar/modules/custom.conf` using existing module `module/spotify`:
 
 ```ini
 [module/custom-spotify]
 inherit = module/spotify
 intervarl = 5
+
+[module/i3-with-icons]
+inherit = module/i3
+
+ws-icon-0 = 1;
+ws-icon-1 = 2;
+ws-icon-2 = 3;
+ws-icon-3 = 4;
+ws-icon-4 = 5;
+ws-icon-5 = 6;
+ws-icon-6 = 7;
+ws-icon-7 = 8;
+
+; modified labels using icon
+label-focused = %index% %icon%
+label-unfocused = %index% %icon%
+label-visible = %index% %icon%
 ```
 
 #### Custom Bar Example
