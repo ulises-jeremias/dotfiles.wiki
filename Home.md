@@ -8,6 +8,8 @@
 </div>
 <div align="center">
 
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/PandaFoss/Awesome-Arch)
+[![AUR Development](https://img.shields.io/aur/version/dots-git?label=AUR)](https://aur.archlinux.org/packages/dots-git)
 [![Docs Deployment][docsdeploymentbadge]][docsdeploymenturl]
 [![License: MIT][licensebadge]][licenseurl]
 
@@ -15,29 +17,29 @@
 
 Dotfiles generator that allows quick configuration of different window managers in multiple OSs.
 
-## How it looks
+![Dotfiles Overview](https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/demo.gif)
 
-<center>
+## Arch Linux
 
-<img src="https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/screen.png" align="left" width="49%" style="margin-left: 0%; margin-right: 2%">
+> Install [dots](https://aur.archlinux.org/packages/dots-git/) from AUR
 
-<img src="https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/nvim.png" width="49%" />
+```sh
+$ yay dots-git
+$ dots --help
+```
 
-<img src="https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/demo.gif" width="100%" style="margin-top: 15px;" />
+## Installation from Source
 
-</center>
-
-## Installation
+> Use this for any OS that is not `Arch Linux` or `Arch Linux based distro`
 
 ```sh
 $ git clone https://github.com/ulises-jeremias/dotfiles /tmp/dotfiles
 $ cd /tmp/dotfiles
-$ ./install --wms=<WMS> # use -h to know more about install options
+$ sudo ./install
+$ dots --help
 ```
 
-being `WMS = i3,openbox,...`.
-
-The installation script will install all the necessary dependencies that allow your dotfiles config work correctly.
+The installation script allows you to install all the necessary dependencies that allow your dotfiles config work correctly.
 
 [docsdeploymentbadge]: https://github.com/ulises-jeremias/dotfiles/workflows/Deploy%20Docs/badge.svg
 [licensebadge]: https://img.shields.io/badge/License-MIT-blue.svg

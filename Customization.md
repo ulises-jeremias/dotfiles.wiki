@@ -16,3 +16,13 @@ with the same flags you did before but with `--nodeps` to avoid installing all d
 
 - In some cases there are directories that already have their own `./install` script. You will need to execute only that
 installation script if the changes are on those directories.
+
+### Examples
+
+![i3 with alacritty](https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/nvim.png)
+
+![Apps finder](https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/screenshot-launchpad.png)
+
+![Apps finder](https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/screenshot-spotlight-dark.png)
+
+![Apps finder](https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/screenshot-nord-two-lines.png)
