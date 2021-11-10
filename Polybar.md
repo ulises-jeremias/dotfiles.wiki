@@ -1,7 +1,7 @@
 In this section you can find everything related to the customization of polybar.
 
 - [Parameters](#parameters)
-  - [Some arguments](#some-arguments)
+  - [Some Parameters](#some-parameters)
 - [Modules](#modules)
 - [Custom Bars & Modules](#custom-bars--modules)
   - [Examples](#examples)
@@ -10,11 +10,11 @@ In this section you can find everything related to the customization of polybar.
 
 ## Parameters
 
-The polybar configuration is parameterizable. For this you can modify the parameters of the file `<dotfiles_dir>/custom-config/Xresources.d/polybar`. In case you have problems with this, you can check the default values in `<dotfiles_dir>/default-config/Xresources.d/polybar`.
+The polybar configuration is **parameterizable**. For this you can modify the parameters of the file `<dotfiles_dir>/custom-config/Xresources.d/polybar`. In case you have problems with this, you can check the default values in `<dotfiles_dir>/default-config/Xresources.d/polybar`.
 
 There are a lot of parameters on that file that makes it possible to customize the different bars to make your own setup based on all existing tools that these dotfiles provides.
 
-### Some arguments
+### Some Parameters
 
 - **`polybar.polybars`**
 
@@ -85,7 +85,7 @@ Example of custom modules defined at `<dotfiles_dir>/custom-config/polybar/modul
 ```ini
 [module/custom-spotify]
 inherit = module/spotify
-intervarl = 5
+interval = 5
 
 [module/i3-with-icons]
 inherit = module/i3
