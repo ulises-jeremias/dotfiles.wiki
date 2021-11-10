@@ -2,7 +2,6 @@
 - 🔧 [Customization](./Customization)
   - [Window Managers](./Window-Managers)
     - [Xfce4](./Xfce4)
-      - [Xfce4-Customization](#xfce4-customization)
     - [i3 Gaps](./i3)
       - [i3 Keybindings](#i3-keybindings)
     - [Openbox](./Openbox)
