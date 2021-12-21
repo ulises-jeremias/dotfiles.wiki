@@ -26,6 +26,26 @@ export LD_LIBRARY_PATH PATH GOPATH GOROOT
 
 This file will be automatically sourced.
 
+## Zsh + Antigen
+
+[Antigen](https://github.com/zsh-users/antigen) is a small set of functions that help you easily manage your shell (zsh) plugins, called bundles. The concept is pretty much the same as bundles in a typical vim+pathogen setup.
+
+You can easily add antigen as your plugins manager on your zsh configuration.
+
+First execute the following command to download the latest stable version of antigen into your home directory (check the [installation](https://github.com/zsh-users/antigen#installation) steps for more details):
+
+```sh
+curl -L git.io/antigen > ~/.antigen.zsh
+```
+
+Then create the file `<dotfiles_dir>/custom-config/zsh/antigen.sh` with the following content:
+
+```sh
+source "${HOME}"/.antigen.zsh
+
+antigen apply
+```
+
 ## Zsh + Power Level 10k
 
 You can use [Power Level 10k](https://github.com/romkatv/powerlevel10k) as your zsh theme installing it and creating a file at your `custom-config`, e.g. `<dotfiles_dir>/custom-config/zsh/p10k.sh`, with the following content:
