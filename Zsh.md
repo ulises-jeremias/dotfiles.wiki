@@ -5,13 +5,18 @@ For example, you can create the file `<dotfiles_dir>/custom-config/zsh/paths.sh`
 ```sh
 # custom exports
 
-LD_LIBRARY_PATH="/usr/local/lib:/usr/lib:${LD_LIBRARY_PATH}"
-PATH="$(yarn global bin):$HOME/bin:$HOME/.local/bin:$PATH"
+# custom bin directory
+PATH="$HOME/bin:$HOME/.local/bin:$PATH"
 
-# fnm
+# ld
+LD_LIBRARY_PATH="/usr/local/lib:/usr/lib:${LD_LIBRARY_PATH}"
+
+# yarn and fnm
+PATH="$(yarn global bin):$PATH"
 PATH="$HOME/.fnm:$PATH"
 eval "$(fnm env)"
 
+# Golang
 GOPATH="$HOME/go"
 GOROOT="$HOME/.go"
 PATH="$GOPATH/bin:$PATH"
