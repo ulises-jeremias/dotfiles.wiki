@@ -46,6 +46,8 @@ source "${HOME}"/.antigen.zsh
 antigen apply
 ```
 
+This file will be automatically sourced.
+
 ## Zsh + Power Level 10k
 
 You can use [Power Level 10k](https://github.com/romkatv/powerlevel10k) as your zsh theme installing it and creating a file at your `custom-config`, e.g. `<dotfiles_dir>/custom-config/zsh/p10k.sh`, with the following content:
