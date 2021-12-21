@@ -13,6 +13,6 @@
       - [Modules](#modules)
       - [Custom Bars & Modules](#custom-bars--modules)
     - [Zsh](./Zsh)
-    - [Zsh + Power Level 10k](#zsh-power-level-10k)
-    - [Zsh + Oh My Zsh](#zsh-oh-my-zsh)
+      - [Zsh + Power Level 10k](#zsh-power-level-10k)
+      - [Zsh + Oh My Zsh](#zsh-oh-my-zsh)
 - 🧪 [Testing](./Testing)
