@@ -5,12 +5,18 @@ For example, you can create the file `<dotfiles_dir>/custom-config/zsh/paths.sh`
 ```sh
 # custom exports
 
-export LD_LIBRARY_PATH=/usr/local/lib
-export PATH="$(yarn global bin):$HOME/bin:$HOME/.local/bin:$PATH"
+LD_LIBRARY_PATH="/usr/local/lib:/usr/lib:${LD_LIBRARY_PATH}"
+PATH="$(yarn global bin):$HOME/bin:$HOME/.local/bin:$PATH"
 
-export NVM_DIR="$HOME/.config"
-[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
-[ -s "$NVM_DIR/zsh_completion" ] && \. "$NVM_DIR/zsh_completion"  # This loads nvm zsh_completion
+# fnm
+PATH="$HOME/.fnm:$PATH"
+eval "$(fnm env)"
+
+GOPATH="$HOME/go"
+GOROOT="$HOME/.go"
+PATH="$GOPATH/bin:$PATH"
+
+export LD_LIBRARY_PATH PATH GOPATH GOROOT
 ```
 
 This file will be automatically sourced.
