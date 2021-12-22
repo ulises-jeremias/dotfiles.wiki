@@ -12,10 +12,12 @@ $ git pull origin master
 If you updated the updated the directory `<dotfiles_dir>/custom-config` you will need to apply those changes:
 
 - To apply configuration files from scratch after the installation process you should only run the installation command
-with the same flags you did before but with `--nodeps` to avoid installing all dependencies again.
+  with the same flags you did before but with `--nodeps` to avoid installing all dependencies again.
 
 - In some cases there are directories that already have their own `./install` script. You will need to execute only that
-installation script if the changes are on those directories.
+  installation script if the changes are on those directories.
+
+- **In case you want to ensure that your customizations are applied to all your dotfiles you should run the script `<dotfiles_dir>/install`.** This will automatically run the installation process for all the dotfiles in your dotfiles directory.
 
 ### Examples
 
