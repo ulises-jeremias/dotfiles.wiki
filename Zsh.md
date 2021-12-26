@@ -26,6 +26,21 @@ export LD_LIBRARY_PATH PATH GOPATH GOROOT
 
 This file will be automatically sourced.
 
+## Parameters
+
+It is possible to parameterize the default zsh configuration with certain environment variables. You just need to create the file `<dotfiles_dir>/custom-config/zsh/zsh-preconfig.sh` with one of the following variables:
+
+- `ZSH_NO_DEFAULTS`: If set, the default configuration will not be loaded.
+- `ZSH_NO_DEFAULT_PROMPT`: If set, the default prompt will not be loaded.
+
+Example file content:
+
+```sh
+ZSH_NO_DEFAULT_PROMPT=true
+```
+
+This will prevent the default prompt to be loaded, but the default configuration will still be loaded.
+
 ## Zsh + Antigen
 
 [Antigen](https://github.com/zsh-users/antigen) is a small set of functions that help you easily manage your shell (zsh) plugins, called bundles. The concept is pretty much the same as bundles in a typical vim+pathogen setup.
