@@ -4,12 +4,12 @@ This module is a wrapper around the [`internal/pulseaudio`](https://github.com/p
 
 - `pulseaudio` is a simple wrapper around the [`internal/pulseaudio`](https://github.com/polybar/polybar/wiki/Module:-pulseaudio) module that shows the volume and mute state of the default sink.
 
-![](https://raw.githubusercontent.com/wiki/ulises-jeremias/dotfiles/images/polybar/modules/pulseaudio-muted.jpg)
-![](https://raw.githubusercontent.com/wiki/ulises-jeremias/dotfiles/images/polybar/modules/pulseaudio-75.jpg)
-![](https://raw.githubusercontent.com/wiki/ulises-jeremias/dotfiles/images/polybar/modules/pulseaudio-100.jpg)
+| Muted                                                                                                            | 75 %                                                                                                          | 100 %                                                                                                          |
+| :--------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------ | :------------------------------------------------------------------------------------------------------------- |
+| ![](https://raw.githubusercontent.com/wiki/ulises-jeremias/dotfiles/images/polybar/modules/pulseaudio-muted.jpg) | ![](https://raw.githubusercontent.com/wiki/ulises-jeremias/dotfiles/images/polybar/modules/pulseaudio-75.jpg) | ![](https://raw.githubusercontent.com/wiki/ulises-jeremias/dotfiles/images/polybar/modules/pulseaudio-100.jpg) |
 
 - `pulseaudio-bar` is a simple wrapper around `pulseaudio` that shows the volume and mute state of the default sink as a bar.
 
-![](https://raw.githubusercontent.com/wiki/ulises-jeremias/dotfiles/images/polybar/modules/pulseaudio-muted.jpg)
-![](https://raw.githubusercontent.com/wiki/ulises-jeremias/dotfiles/images/polybar/modules/pulseaudio-bar-75.jpg)
-![](https://raw.githubusercontent.com/wiki/ulises-jeremias/dotfiles/images/polybar/modules/pulseaudio-bar-100.jpg)
+| Muted                                                                                                            | 75 %                                                                                                              | 100 %                                                                                                              |
+| :--------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------- |
+| ![](https://raw.githubusercontent.com/wiki/ulises-jeremias/dotfiles/images/polybar/modules/pulseaudio-muted.jpg) | ![](https://raw.githubusercontent.com/wiki/ulises-jeremias/dotfiles/images/polybar/modules/pulseaudio-bar-75.jpg) | ![](https://raw.githubusercontent.com/wiki/ulises-jeremias/dotfiles/images/polybar/modules/pulseaudio-bar-100.jpg) |
