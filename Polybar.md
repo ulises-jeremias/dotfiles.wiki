@@ -2,7 +2,6 @@ In this section you can find everything related to the customization of polybar.
 
 - [Parameters](#parameters)
   - [Some Parameters](#some-parameters)
-- [Modules](#modules)
 - [Custom Bars & Modules](#custom-bars--modules)
   - [Examples](#examples)
     - [Custom Module Example](#custom-module-example)
@@ -67,8 +66,6 @@ There are a lot of parameters on that file that makes it possible to customize t
 - **`polybar.<bar>.border.top.size`**, **`polybar.<bar>.border.bottom.size`**, **`polybar.<bar>.border.right.size`** and **`polybar.<bar>.border.left.size`**
 
   Used to define border sizes.
-
-## Modules
 
 ## Custom Bars & Modules
 
