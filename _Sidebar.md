@@ -16,7 +16,7 @@
       - [Parameters](#parameters)
       - [Custom Bars & Modules](#custom-bars--modules)
       - Modules
-        - [alsa](./Polybar/Modules/alsa.md)
+        - [alsa](#)
     - [Zsh](./Zsh)
       - [Zsh + Antigen](#zsh-antigen)
       - [Zsh + Power Level 10k](#zsh-power-level-10k)
