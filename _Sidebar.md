@@ -16,7 +16,9 @@
       - [Parameters](#parameters)
       - [Custom Bars & Modules](#custom-bars--modules)
       - Modules
-        - [alsa](#)
+        - [alsa](Polybar-Modules:-alsa)
+        - [microphone](Polybar-Modules:-microphone)
+        - [pulseaudio](Polybar-Modules:-pulseaudio)
     - [Zsh](./Zsh)
       - [Zsh + Antigen](#zsh-antigen)
       - [Zsh + Power Level 10k](#zsh-power-level-10k)
