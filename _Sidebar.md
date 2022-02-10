@@ -17,6 +17,7 @@
       - [Custom Bars & Modules](#custom-bars--modules)
       - Modules
         - [alsa](./Polybar-Modules:-alsa)
+        - [bluetooth](./Polybar-Modules:-bluetooth)
         - [microphone](./Polybar-Modules:-microphone)
         - [pulseaudio](./Polybar-Modules:-pulseaudio)
     - [Zsh](./Zsh)
