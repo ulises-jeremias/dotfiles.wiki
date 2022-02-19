@@ -1,7 +1,7 @@
 <div align="center">
 <h1>Dotfiles Generator</h1>
 
-[Docs](https://ulises-jeremias.github.io/dotfiles) |
+[Docs](https://github.com/ulises-jeremias/dotfiles/wiki) |
 [Changelog](#) |
 [Contributing](https://github.com/ulises-jeremias/dotfiles/blob/master/.github/CONTRIBUTING.md)
 
@@ -9,8 +9,8 @@
 <div align="center">
 
 [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/PandaFoss/Awesome-Arch)
-[![AUR Development](https://img.shields.io/aur/version/dots-git?label=AUR)](https://aur.archlinux.org/packages/dots-git)
-[![Docs Deployment][docsdeploymentbadge]][docsdeploymenturl]
+[![AUR Stable](https://img.shields.io/aur/version/dots-stable?label=AUR Stable)](https://aur.archlinux.org/packages/dots-stable)
+[![AUR Development](https://img.shields.io/aur/version/dots-git?label=AUR Develop)](https://aur.archlinux.org/packages/dots-git)
 [![License: MIT][licensebadge]][licenseurl]
 
 </div>
@@ -23,7 +23,14 @@ Dotfiles generator that allows quick configuration of different window managers 
 
 ## Arch Linux
 
-> Install [dots](https://aur.archlinux.org/packages/dots-git/) from AUR
+Install [dots-stable](https://aur.archlinux.org/packages/dots-stable/) from AUR
+
+```sh
+$ yay dots-stable
+$ dots --help
+```
+
+or install the rolling release [dots-git](https://aur.archlinux.org/packages/dots-git/) from AUR
 
 ```sh
 $ yay dots-git
@@ -45,5 +52,4 @@ The installation script allows you to install all the necessary dependencies tha
 
 [docsdeploymentbadge]: https://github.com/ulises-jeremias/dotfiles/workflows/Deploy%20Docs/badge.svg
 [licensebadge]: https://img.shields.io/badge/License-MIT-blue.svg
-[docsdeploymenturl]: https://github.com/ulises-jeremias/dotfiles/commits/master
 [licenseurl]: https://github.com/ulises-jeremias/dotfiles/blob/master/LICENSE
