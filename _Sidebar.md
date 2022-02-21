@@ -25,5 +25,5 @@
       - [Zsh + Power Level 10k](Zsh#zsh-power-level-10k)
       - [Zsh + Oh My Zsh](Zsh#zsh-oh-my-zsh)
 - ⏏️ [Dots Eject](Eject)
-- 💯 [Contributing](https://github.com/ulises-jeremias/dotfiles/blob/master/.github/CONTRIBUTING.md)
+- 💯 [Contributing](CONTRIBUTING)
 - 🧪 [Testing](Testing)
