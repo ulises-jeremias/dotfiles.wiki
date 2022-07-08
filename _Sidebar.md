@@ -24,6 +24,6 @@
       - [Zsh + Antigen](Zsh#zsh-antigen)
       - [Zsh + Power Level 10k](Zsh#zsh-power-level-10k)
       - [Zsh + Oh My Zsh](Zsh#zsh-oh-my-zsh)
-- ⏏️ [Dots Eject](Eject)
+- ⏏️ [Dots Eject](Dots-Eject)
 - 💯 [Contributing](CONTRIBUTING)
 - 🧪 [Testing](Testing)
