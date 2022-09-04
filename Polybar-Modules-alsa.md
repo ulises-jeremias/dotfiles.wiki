@@ -13,3 +13,11 @@ There are a number of issues when alsa is used to control the volume in a pulsea
 | Muted                                                                                                      | 45 %                                                                                                    | 75 %                                                                                                    | 100 %                                                                                                    |
 | :--------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------ | :------------------------------------------------------------------------------------------------------ | :------------------------------------------------------------------------------------------------------- |
 | ![](https://raw.githubusercontent.com/wiki/ulises-jeremias/dotfiles/images/polybar/modules/alsa-muted.jpg) | ![](https://raw.githubusercontent.com/wiki/ulises-jeremias/dotfiles/images/polybar/modules/alsa-45.jpg) | ![](https://raw.githubusercontent.com/wiki/ulises-jeremias/dotfiles/images/polybar/modules/alsa-75.jpg) | ![](https://raw.githubusercontent.com/wiki/ulises-jeremias/dotfiles/images/polybar/modules/alsa-100.jpg) |
+
+> Usage
+
+| Bind             | Event                |
+| ---------------- | -------------------- |
+| mouse left click | toggle mute          |
+| scroll up        | volume + 5% for each |
+| scroll down      | volume - 5% for each |
