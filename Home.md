@@ -21,35 +21,5 @@ Dotfiles generator that allows quick configuration of different window managers 
 
 ![Dotfiles Overview](https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/demo.gif)
 
-## Arch Linux
-
-Install [dots-stable](https://aur.archlinux.org/packages/dots-stable/) from AUR
-
-```sh
-$ yay dots-stable
-$ dots --help
-```
-
-or install the rolling release [dots-git](https://aur.archlinux.org/packages/dots-git/) from AUR
-
-```sh
-$ yay dots-git
-$ dots --help
-```
-
-## Installation from Source
-
-> Use this for any OS that is not `Arch Linux` or `Arch Linux based distro`
-
-```sh
-$ git clone https://github.com/ulises-jeremias/dotfiles /tmp/dotfiles
-$ cd /tmp/dotfiles
-$ sudo ./install
-$ dots --help
-```
-
-The installation script allows you to install all the necessary dependencies that allow your dotfiles config work correctly.
-
-[docsdeploymentbadge]: https://github.com/ulises-jeremias/dotfiles/workflows/Deploy%20Docs/badge.svg
 [licensebadge]: https://img.shields.io/badge/License-MIT-blue.svg
 [licenseurl]: https://github.com/ulises-jeremias/dotfiles/blob/master/LICENSE
