@@ -18,12 +18,12 @@
 Dotfiles generator that allows quick configuration of different window managers in multiple OSs.
 
 <div class="container">
-  <img alt="Dotfiles Screen Overview" src="./static/screen-2.jpg" />
-  <img alt="Nord Two Lines" src="./static/screenshot-nord-two-lines.png" />
-  <img alt="Launchpad" src="./static/screenshot-launchpad.png" />
-  <img alt="Spotlight Dark" src="./static/screenshot-spotlight-dark.png" />
-  <img alt="Dotfiles Overview" src="./static/demo.gif" />
-  <img alt="i3 with alacritty" src="./static/nvim.png" />
+  <img alt="Dotfiles Screen Overview" src="https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/screen-2.jpg" />
+  <img alt="Nord Two Lines" src="https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/screenshot-nord-two-lines.png" />
+  <img alt="Launchpad" src="https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/screenshot-launchpad.png" />
+  <img alt="Spotlight Dark" src="https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/screenshot-spotlight-dark.png" />
+  <img alt="Dotfiles Overview" src="https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/demo.gif" />
+  <img alt="i3 with alacritty" src="https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/nvim.png" />
 </div>
 
 [licensebadge]: https://img.shields.io/badge/License-MIT-blue.svg
