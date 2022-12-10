@@ -17,9 +17,14 @@
 
 Dotfiles generator that allows quick configuration of different window managers in multiple OSs.
 
-![Dotfiles Screen Overview](https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/screen-2.jpg)
-
-![Dotfiles Overview](https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/demo.gif)
+<div class="container">
+  <img alt="Dotfiles Screen Overview" src="./static/screen-2.jpg" />
+  <img alt="Nord Two Lines" src="./static/screenshot-nord-two-lines.png" />
+  <img alt="Launchpad" src="./static/screenshot-launchpad.png" />
+  <img alt="Spotlight Dark" src="./static/screenshot-spotlight-dark.png" />
+  <img alt="Dotfiles Overview" src="./static/demo.gif" />
+  <img alt="i3 with alacritty" src="./static/nvim.png" />
+</div>
 
 [licensebadge]: https://img.shields.io/badge/License-MIT-blue.svg
 [licenseurl]: https://github.com/ulises-jeremias/dotfiles/blob/master/LICENSE
