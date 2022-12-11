@@ -1,4 +1,4 @@
-`[module/jgmenu]` is a module that shows a button to open a menu. It uses [jgmenu] to display the menu.
+`[module/jgmenu]` is a module that shows a button to open a menu. It uses `jgmenu` to display the menu.
 
 | Bind              | Event                                         |
 | ----------------- | --------------------------------------------- |
