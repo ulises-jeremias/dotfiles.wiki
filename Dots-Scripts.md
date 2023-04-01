@@ -5,12 +5,14 @@ However, as we add scripts, it becomes more difficult to keep track of all the e
 ## Usage
 
 ```sh
-$ dots-scripts --help # show help
-$ dots-scripts --list # list all available scripts
-$ dots-scripts rofi-run --version # run a script with flags
+dots-scripts --help # show help
+dots-scripts --list # list all available scripts
+dots-scripts rofi-run --version # run a script with flags
 ```
 
 ## Scripts list
+
+> This list may not be up to date. You can always check the list of scripts by running `dots-scripts --list`.
 
 - `autostart`: bootstrap for all the important apps on the system init
 - `brightness`: control the brightness of the screen using different backends such us `xbacklight`, `brightnessctl`, `blight` or `xrandr`

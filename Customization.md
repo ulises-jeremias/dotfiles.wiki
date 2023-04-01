@@ -1,10 +1,10 @@
 There is no need to fork this repository in order to customize it. Everything can be customized by leveraging the generated dotfiles directory. You are encouraged to maintain a separate github repository of configurations for your own dotfiles.
 
 ```sh
-$ cd <dotfiles_dir>
-$ git init
-$ git remote add origin git@github.com:your-username/your-dotfiles-repo.git
-$ git pull origin master
+cd <dotfiles_dir>
+git init
+git remote add origin git@github.com:your-username/your-dotfiles-repo.git
+git pull origin master
 ```
 
 If you updated the updated the directory `<dotfiles_dir>/config` you will need to apply those changes:
