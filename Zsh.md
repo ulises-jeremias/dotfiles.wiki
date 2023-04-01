@@ -1,10 +1,8 @@
-Any file in your `<dotfiles_dir>/custom-config` directory ending with `.sh` will automatically be sourced when you open a shell. You can use this to add additional alias, functions, etc.
+Any file in your `<dotfiles_dir>/config/zsh/custom` directory ending with `.zsh` will automatically be sourced when you open a shell. You can use this to add additional alias, functions, etc.
 
-For example, you can create the file `<dotfiles_dir>/custom-config/zsh/paths.sh` with the following content.
+For example, you can create the file `<dotfiles_dir>/config/zsh/custom/paths.zsh` with the following content.
 
 ```sh
-# custom exports
-
 # custom bin directory
 PATH="$HOME/bin:$HOME/.local/bin:$PATH"
 
@@ -28,7 +26,7 @@ This file will be automatically sourced.
 
 ## Parameters
 
-It is possible to parameterize the default zsh configuration with certain environment variables. You just need to create the file `<dotfiles_dir>/custom-config/zsh/zsh-preconfig.sh` with one of the following variables:
+It is possible to parameterize the default zsh configuration with certain environment variables. You just need to create the file `<dotfiles_dir>/config/zsh/custom/zsh-preconfig.zsh` with one of the following variables:
 
 - `ZSH_NO_DEFAULTS`: If set, the default configuration will not be loaded.
 - `ZSH_NO_DEFAULT_PROMPT`: If set, the default prompt will not be loaded.
@@ -53,7 +51,7 @@ First execute the following command to download the latest stable version of ant
 curl -L git.io/antigen > ~/.antigen.zsh
 ```
 
-Then create the file `<dotfiles_dir>/custom-config/zsh/antigen.sh` with the following content:
+Then create the file `<dotfiles_dir>/config/zsh/custom/antigen.zsh` with the following content:
 
 ```sh
 source "${HOME}"/.antigen.zsh
@@ -65,7 +63,7 @@ This file will be automatically sourced.
 
 ## Zsh + Power Level 10k
 
-You can use [Power Level 10k](https://github.com/romkatv/powerlevel10k) as your zsh theme installing it and creating a file at your `custom-config`, e.g. `<dotfiles_dir>/custom-config/zsh/p10k.sh`, with the following content:
+You can use [Power Level 10k](https://github.com/romkatv/powerlevel10k) as your zsh theme installing it and creating a custom file, e.g. `<dotfiles_dir>/config/zsh/custom/p10k.zsh`, with the following content:
 
 ```sh
 # Source Power Level 10k <<1

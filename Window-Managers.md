@@ -1,6 +1,6 @@
 This section explains how to customize the installed window managers.
 
-**IMPORTANT**: It is important to note that in some cases, to update configuration files after the installation process you should only run the command `<dotfiles_dir>/default-config/install` after having modified the contents of the directory `<dotfiles_dir>/custom-config`.
+**IMPORTANT**: It is important to note that in some cases, to update configuration files after the installation process you should only run the command `<dotfiles_dir>/install` after having modified the contents of the directory `<dotfiles_dir>/config`.
 
 ---
 

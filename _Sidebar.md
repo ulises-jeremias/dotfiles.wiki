@@ -8,14 +8,14 @@
       - [i3 Keybindings](i3#i3-keybindings)
     - [Openbox](Openbox)
       - [Openbox Configuration](Openbox#openbox-configuration)
-  - 📚 [Misc Customization](Misc-Customization)
+  - 📚 Misc Customization
     - [Alacritty](Alacritty)
     - [Apps Launcher](Apps-Launcher)
     - [Network Manager](Network-Manager)
     - [Polybar](Polybar)
       - [Parameters](Polybar#parameters)
       - [Custom Bars & Modules](Polybar#custom-bars--modules)
-      - Modules
+      - Available polybar modules
         - [alsa](./Polybar-Modules:-alsa)
         - [backlight](./Polybar-Modules:-backlight)
         - [battery](./Polybar-Modules:-battery)

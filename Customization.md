@@ -1,18 +1,13 @@
-There is no need to fork this repository in order to customize it. Everything can be customized by leveraging the `custom-config` directory. You are encouraged to maintain a separate github repository of configurations for your own dotfiles.
-
-The custom-config directory is intended to be the central location for all of your customizations. It is recommended that you maintain a github repository of your configurations. You may add the contents to the `custom-config` like so;
+There is no need to fork this repository in order to customize it. Everything can be customized by leveraging the generated dotfiles directory. You are encouraged to maintain a separate github repository of configurations for your own dotfiles.
 
 ```sh
-$ cd <dotfiles_dir>/custom-config
+$ cd <dotfiles_dir>
 $ git init
-$ git remote add origin git@github.com:your-username/your-custom-config-repo.git
+$ git remote add origin git@github.com:your-username/your-dotfiles-repo.git
 $ git pull origin master
 ```
 
-If you updated the updated the directory `<dotfiles_dir>/custom-config` you will need to apply those changes:
-
-- To apply configuration files from scratch after the installation process you should only run the installation command
-  with the same flags you did before but with `--nodeps` to avoid installing all dependencies again.
+If you updated the updated the directory `<dotfiles_dir>/config` you will need to apply those changes:
 
 - In some cases there are directories that already have their own `./install` script. You will need to execute only that
   installation script if the changes are on those directories.
