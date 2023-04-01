@@ -13,6 +13,7 @@
     - [Apps Launcher](Apps-Launcher)
     - [Network Manager](Network-Manager)
     - [Polybar](Polybar)
+      - [Parameters](Polybar#parameters)
       - Available polybar modules
         - [alsa](./Polybar-Modules:-alsa)
         - [backlight](./Polybar-Modules:-backlight)
