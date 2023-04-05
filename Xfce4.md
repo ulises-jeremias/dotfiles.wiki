@@ -1,5 +1,3 @@
-We **don't** install the [Xfce4](https://xfce.org/) Window Manager when installing your dotfiles. In case you want to use it, you will need to install it by yourself. You can check the installation instructions for your OS [here](https://xfce.org/download)
-
 As you may know, all `xfce4` configurations are located at `~/.config/xfce4`, which is a symlink to the directory `<dotfiles_dir>/config/xfce4`. You are completely free to configure it as you wish.
 
 As mentioned in the [section above](#window-managers), the installed dotfiles are backed by some xfce4 by default, so you will be able to use them without any additional configuration.

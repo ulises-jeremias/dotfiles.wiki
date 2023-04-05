@@ -14,7 +14,6 @@ dots-scripts rofi-run --version # run a script with flags
 
 > This list may not be up to date. You can always check the list of scripts by running `dots-scripts --list`.
 
-- `autostart`: bootstrap for all the important apps on the system init
 - `brightness`: control the brightness of the screen using different backends such us `xbacklight`, `brightnessctl`, `blight` or `xrandr`
 - `check-network`: check if the network is up
 - `checkupdates`: check for updates
