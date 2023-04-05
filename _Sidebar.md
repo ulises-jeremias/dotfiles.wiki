@@ -5,6 +5,7 @@
   - 🪟 [Window Managers](Window-Managers)
     - [XFCE 4](Xfce4)
     - [i3 WM](i3)
+      - [Autostart Applications](i3#autostart-applications)
       - [i3 Keybindings](i3#i3-keybindings)
     - [Openbox](Openbox)
       - [Openbox Configuration](Openbox#openbox-configuration)
