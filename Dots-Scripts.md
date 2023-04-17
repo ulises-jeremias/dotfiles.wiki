@@ -33,5 +33,4 @@ dots-scripts rofi-run --version # run a script with flags
 - `sysupdate`: update the system
 - `toggle`: toggle the state of some applications
 - `updates`: check for updates
-- `wall-d`: change and restore the wallpaper using different backends such us `feh` or `xwallpaper`
 - `weather`: print the current weather information
