@@ -26,7 +26,8 @@ Zsh is fully compatible with most shell scripts written for Bash. You can run yo
 
 Any file in your `<dotfiles_dir>/config/zsh/custom` directory ending with `.zsh` will automatically be sourced when you open a shell. You can use this to add additional aliases, functions, and more.
 
-<strong>Parameters</strong>
+<details open>
+<summary><strong>Parameters</strong></summary>
 
 It is possible to parameterize the default Zsh configuration with certain environment variables. You just need to create the file `<dotfiles_dir>/config/zsh/custom/zsh-preconfig.zsh` with one of the following variables:
 
@@ -40,8 +41,10 @@ ZSH_NO_DEFAULT_PROMPT=true
 ```
 
 This will prevent the default prompt from being loaded, but the default configuration will still be loaded.
+</details>
 
-<strong>Zsh + Antigen</strong>
+<details>
+<summary><strong>Zsh + Antigen</strong></summary>
 
 [Antigen](https://github.com/zsh-users/antigen) is a small set of functions that help you easily manage your shell (Zsh) plugins, called bundles. It is similar to bundles in a typical vim+pathogen setup.
 
@@ -60,8 +63,10 @@ antigen apply
 ```
 
 This file will be automatically sourced.
+</details>
 
-<strong>Zsh + Power Level 10k</strong>
+<details>
+<summary><strong>Zsh + Power Level 10k</strong></summary>
 
 You can use [Power Level 10k](https://github.com/romkatv/powerlevel10k) as your Zsh theme by installing it and creating a custom file, e.g., `<dotfiles_dir>/config/zsh/custom/p10k.zsh`, with the following content:
 
@@ -75,8 +80,10 @@ source /usr/share/zsh-theme-powerlevel10k/powerlevel10k.zsh-theme
 ```
 
 This file will be automatically sourced.
+</details>
 
-<strong>Zsh + Oh My Zsh</strong>
+<details>
+<summary><strong>Zsh + Oh My Zsh</strong></summary>
 
 To customize your dotfiles setup to use Oh My Zsh, you can follow these steps:
 
@@ -104,3 +111,5 @@ Make sure to replace `/your/oh-my-zsh/path` with the actual path to your Oh My Z
 With these steps, you can easily integrate Oh My Zsh into your dotfiles setup and take advantage of its powerful features and community-driven plugins and themes.
 
 Feel free to explore the Oh My Zsh documentation and customize your shell experience to suit your needs and preferences. Happy customizing! ✨🚀
+</details>
+
