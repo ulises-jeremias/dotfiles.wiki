@@ -1,44 +1,47 @@
-# Dotfiles's contributing guide
+# Dotfiles Contribution Guide
 
-When contributing to this repository, please first discuss the change you wish to make via issue, email, or any other method with the owners of this repository before making a change.
+Thank you for considering contributing to Dotfiles! We appreciate your interest in improving the project. To ensure a smooth and collaborative contribution process, please review the following guidelines.
 
-Please note we have a [code of conduct](https://github.com/ulises-jeremias/dotfiles/blob/master/.github/CODE_OF_CONDUCT.md), please follow it in all your interactions with the project.
+## Communication
 
-You can help contribute to Dotfiles in many ways, including:
+Before making any changes or submitting a pull request, we recommend discussing your proposed changes with the repository owners. This can be done through creating an issue, sending an email, or any other method of communication that suits you. Engaging in a discussion beforehand helps ensure that your contributions align with the project's goals and guidelines.
 
-## Pull Requests
+Please note that Dotfiles has a [Code of Conduct](https://github.com/ulises-jeremias/dotfiles/blob/master/.github/CODE_OF_CONDUCT.md) that we expect all contributors to adhere to. Kindly follow the code of conduct in all your interactions within the project community.
 
-1. Fork the dotfiles repository.
-2. Create a new branch for each feature or improvement.
-3. Send a pull request from each feature branch to the **master** branch.
+## Ways to Contribute
 
-It is very important to separate new features or improvements into separate feature branches, and to send a
-pull request for each branch. This allows us to review and pull in new features or improvements individually.
+You can contribute to Dotfiles in various ways, including:
 
-## Writing code
+### Pull Requests
 
-* Follow shell scripting best practices (e.g. as described in
-[Google's shell style guide](https://google.github.io/styleguide/shell.xml))
-* Try to be POSIX compliant
-* Use `"${variable}"` instead of `$variable`
-* Constants (and global variables) should be in `UPPER_CASE`, other variables
-should be in `lower_case`
-* Use single square brackets (`[ condition ]`) for conditionals
-(e.g. in 'if' statements)
-* Write clean and readable code
-* Write comments where needed (e.g. explaining functions)
-* Explain what arguments a function takes (if any)
-* Use different error codes when exiting and explain when they occur
-at the top of the file
-* If you've created a new file or have made a lot of changes
-(judge this by yourself), you can add a copyright disclaimer below the shebang
-line and below any other copyright notices
-(e.g. `Copyright (C) Jane Doe <contact@jane.doe>`)
-* Always line wrap at 80 characters
-* Scripts should be named `setup-<function>` and should not have an extension
-* Libraries should always have a `.sh` extension and should not have a shebang
-* Neither scripts nor libraries should be executable (their permissions are
-set during compilation)
-* Use `shellscript` to error-check your code
-* Test your code before submitting a PR (not required if it's a draft)
-* Write long and informative commit messages
+To contribute through a pull request, please follow these steps:
+
+1. Fork the Dotfiles repository to your own GitHub account.
+2. Create a new branch for each feature or improvement you plan to work on.
+3. Submit a pull request from each feature branch to the **master** branch of the main repository.
+
+It's essential to separate new features or improvements into separate feature branches and submit a pull request for each branch. This allows us to review and merge new contributions individually, ensuring better visibility and management of changes.
+
+## Code Guidelines
+
+When writing code for Dotfiles, please adhere to the following guidelines:
+
+- Follow shell scripting best practices, such as those outlined in [Google's Shell Style Guide](https://google.github.io/styleguide/shell.xml).
+- Aim for POSIX compliance to ensure compatibility across different environments.
+- Use double quotes around variables (`"${variable}"`) instead of bare variables (`$variable`).
+- Use `UPPER_CASE` for constants and global variables, and `lower_case` for other variables.
+- Utilize single square brackets (`[ condition ]`) for conditionals, such as in 'if' statements.
+- Write clean and readable code, emphasizing clarity and maintainability.
+- Add comments where necessary, especially to explain complex functions or provide context.
+- Clearly document the arguments that a function accepts (if any).
+- Use different error codes when exiting a script and provide explanations for them at the top of the file.
+- Include a copyright disclaimer below the shebang line and any other relevant copyright notices when creating new files or making significant changes.
+- Limit lines to a maximum of 80 characters for improved readability.
+- Name setup scripts as `setup-<function>` without file extensions.
+- Use the `.sh` extension for libraries and exclude the shebang line.
+- Scripts and libraries should not be executable, as permissions will be set during compilation.
+- Validate your code using a shell linter, such as `shellcheck`.
+- Test your code before submitting a pull request (unless it's a draft).
+- Provide detailed and informative commit messages that accurately describe the changes made.
+
+Thank you for considering these guidelines when contributing to Dotfiles. Your efforts contribute to the project's quality and overall success. Happy coding!
