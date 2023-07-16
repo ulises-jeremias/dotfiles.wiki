@@ -9,7 +9,7 @@
       - [i3 Keybindings](i3#i3-keybindings)
     - [Openbox](Openbox)
       - [Openbox Configuration](Openbox#openbox-configuration)
-  - 📚 Misc Customization
+  - 🖌️ Misc Customization
     - [Alacritty](Alacritty)
     - [Apps Launcher](Apps-Launcher)
     - [Network Manager](Network-Manager)
@@ -32,9 +32,10 @@
         - [spotify](./Polybar-Modules:-spotify)
         - [temperature](./Polybar-Modules:-temperature)
     - [Zsh](Zsh)
-      - [Zsh + Antigen](Zsh#zsh-antigen)
-      - [Zsh + Power Level 10k](Zsh#zsh-power-level-10k)
-      - [Zsh + Oh My Zsh](Zsh#zsh-oh-my-zsh)
+      - Customization and Parameters
+      - Zsh + Antigen
+      - Zsh + Power Level 10k
+      - Zsh + Oh My Zsh
 - ⏏️ [Dots Eject](Dots-Eject)
 - 💯 [Contributing](CONTRIBUTING)
 - 🧪 [Testing](Testing)
