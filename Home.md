@@ -1,10 +1,10 @@
 <div align="center">
-<h1>Dotfiles Generator</h1>
-
-[Docs](https://github.com/ulises-jeremias/dotfiles/wiki) |
-[Changelog](#) |
-[Contributing](https://github.com/ulises-jeremias/dotfiles/blob/master/.github/CONTRIBUTING.md)
-
+  <h1>🚀 Dotfiles Generator</h1>
+  
+  [Docs](https://github.com/ulises-jeremias/dotfiles/wiki) |
+  [Changelog](#) |
+  [Contributing](https://github.com/ulises-jeremias/dotfiles/blob/master/.github/CONTRIBUTING.md)
+  
 </div>
 <div align="center">
 
@@ -15,7 +15,21 @@
 
 </div>
 
-Dotfiles generator that allows quick configuration of different window managers in multiple OSs.
+<div align="justify">
+
+The Dotfiles Generator is a powerful tool that allows you to quickly configure different window managers in multiple operating systems. Whether you are looking for a Linux rice reference or want to replicate my personal configuration, this tool provides an efficient and streamlined process.
+
+Here are some key features of the Dotfiles Generator:
+
+- **Window Manager**: 🍱 Choose between i3, Openbox, or XFCE to customize your desktop experience.
+- **Panel**: 🌸 Utilize Polybar, a flexible and feature-rich panel, to enhance your desktop workflow.
+- **Application Launcher**: 🚀 Rofi, a fast and lightweight application launcher, provides quick access to your favorite apps.
+- **Desktop Notification**: 🌿 Enjoy Dunst, a minimalist notification daemon, for unobtrusive notifications.
+- **Terminal Emulator**: 🌿 Alacritty, a GPU-accelerated terminal emulator, ensures smooth and responsive terminal sessions.
+- **Shell**: 🐚 Customize your shell experience with Zsh and take advantage of various post-installation tweaks.
+- **Compositor**: 🍧 Enhance your desktop's visual appeal with Picom, a compositor for achieving eye-catching effects.
+- **File Manager**: 🃏 Thunar, a versatile file manager, allows you to navigate your file system with ease.
+- and many more!
 
 <div class="container">
   <img alt="Dotfiles Screen Overview" src="https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/screen-2.jpg" />
@@ -24,6 +38,8 @@ Dotfiles generator that allows quick configuration of different window managers 
   <img alt="Spotlight Dark" src="https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/screenshot-spotlight-dark.png" />
   <img alt="Dotfiles Overview" src="https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/demo.gif" />
   <img alt="i3 with alacritty" src="https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/nvim.png" />
+</div>
+
 </div>
 
 [licensebadge]: https://img.shields.io/badge/License-MIT-blue.svg
