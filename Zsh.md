@@ -1,47 +1,32 @@
-Zsh, or Z Shell, is a powerful and feature-rich shell that provides an enhanced command-line experience. It is designed to be highly customizable and offers many advantages over other shells like Bash or Fish. In our dotfiles setup, we have chosen to use Zsh as the default shell for several reasons.
+💡 **Introduction**
 
-🚀 **Improved User Experience**: Zsh offers many interactive features that enhance productivity and convenience. It provides advanced tab completion, spelling correction, history search, and globbing capabilities, making it easier and faster to work with the command line.
+Zsh, or Z Shell, is a powerful and feature-rich shell that provides an enhanced command-line experience. It offers a wide range of interactive features, extensive customization options, and advanced scripting capabilities. In our dotfiles setup, we have chosen to use Zsh as the default shell due to its numerous advantages over other shells like Bash or Fish.
 
-🔧 **Customization Options**: Zsh is highly customizable, allowing you to personalize your shell environment to suit your preferences. With Zsh, you can define custom functions, aliases, and keybindings to streamline your workflow. You can also choose from a wide range of prompt themes and plugins to enhance your shell experience.
+🚀 **Improved User Experience**
 
-💡 **Advanced Scripting Support**: Zsh offers a powerful scripting language with additional features compared to other shells. It supports advanced control structures, associative arrays, and regular expressions, making it a great choice for scripting complex tasks.
+Zsh provides advanced features that enhance productivity and convenience. With features like advanced tab completion, spelling correction, history search, and powerful globbing capabilities, working with the command line becomes easier and faster.
 
-🔋 **Extensive Plugin Ecosystem**: Zsh has a vibrant community that has developed numerous plugins and extensions to extend its functionality. You can easily enhance your Zsh environment with plugins for syntax highlighting, auto-suggestions, Git integration, and more. These plugins can greatly improve your productivity and make working in the shell more enjoyable.
+🔧 **Customization Options**
 
-🔗 **Seamless Compatibility**: Zsh is fully compatible with most shell scripts written for Bash. You can run your existing Bash scripts without any modifications in Zsh, ensuring a smooth transition. Additionally, Zsh provides better handling of corner cases and edge scenarios compared to other shells.
+Zsh is highly customizable, allowing you to personalize your shell environment. You can define custom functions, aliases, and keybindings to streamline your workflow. Additionally, Zsh offers a wide range of prompt themes and plugins to enhance your shell experience, making it adaptable to your preferences and needs.
 
-By using Zsh as the default shell in our dotfiles setup, we aim to provide an optimized and personalized command-line experience. With its extensive features, customization options, and vibrant community support, Zsh empowers you to maximize your productivity and efficiency in the shell environment.
+💡 **Advanced Scripting Support**
+
+Zsh offers a powerful scripting language with additional features compared to other shells. It supports advanced control structures, associative arrays, and regular expressions, making it an excellent choice for scripting complex tasks. Zsh's scripting capabilities enable you to write efficient and robust scripts.
+
+🔋 **Extensive Plugin Ecosystem**
+
+Zsh has a vibrant community that has developed numerous plugins and extensions to extend its functionality. You can easily enhance your Zsh environment with plugins for syntax highlighting, auto-suggestions, Git integration, and more. These plugins greatly improve productivity and make working in the shell more enjoyable.
+
+🔗 **Seamless Compatibility**
+
+Zsh is fully compatible with most shell scripts written for Bash. You can run your existing Bash scripts without any modifications in Zsh, ensuring a smooth transition. Additionally, Zsh provides better handling of corner cases and edge scenarios, making it a reliable choice for shell scripting.
 
 ## Customizing Zsh!
 
-Any file in your `<dotfiles_dir>/config/zsh/custom` directory ending with `.zsh` will automatically be sourced when you open a shell. You can use this to add additional aliases, functions, etc.
+Any file in your `<dotfiles_dir>/config/zsh/custom` directory ending with `.zsh` will automatically be sourced when you open a shell. You can use this to add additional aliases, functions, and more.
 
-For example, you can create the file `<dotfiles_dir>/config/zsh/custom/paths.zsh` with the following content:
-
-```sh
-# custom bin directory
-PATH="$HOME/bin:$HOME/.local/bin:$PATH"
-
-# ld
-LD_LIBRARY_PATH="/usr/local/lib:/usr/lib:${LD_LIBRARY_PATH}"
-
-# yarn and fnm
-PATH="$(yarn global bin):$PATH"
-PATH="$HOME/.fnm:$PATH"
-eval "$(fnm env)"
-
-# Golang
-GOPATH="$HOME/go"
-GOROOT="$HOME/.go"
-PATH="$GOPATH/bin:$PATH"
-
-export LD_LIBRARY_PATH PATH GOPATH GOROOT
-```
-
-This file will be automatically sourced.
-
-<details>
-<summary>Parameters</summary>
+<strong>Parameters</strong>
 
 It is possible to parameterize the default Zsh configuration with certain environment variables. You just need to create the file `<dotfiles_dir>/config/zsh/custom/zsh-preconfig.zsh` with one of the following variables:
 
@@ -55,16 +40,12 @@ ZSH_NO_DEFAULT_PROMPT=true
 ```
 
 This will prevent the default prompt from being loaded, but the default configuration will still be loaded.
-</details>
 
-<details>
-<summary>Zsh + Antigen</summary>
+<strong>Zsh + Antigen</strong>
 
-[Antigen](https://github.com/zsh-users/antigen) is a small set of functions that help you easily manage your shell (Zsh) plugins, called bundles. The concept is pretty much the same as bundles in a typical vim+pathogen setup.
+[Antigen](https://github.com/zsh-users/antigen) is a small set of functions that help you easily manage your shell (Zsh) plugins, called bundles. It is similar to bundles in a typical vim+pathogen setup.
 
-You can easily add Antigen as your plugins manager on your Zsh configuration.
-
-First, execute the following command to download the latest stable version of Antigen into your home directory (check the [installation](https://github.com/zsh-users/antigen#installation) steps for more details):
+To add Antigen as your plugin manager, execute the following command to download the latest stable version of Antigen into your home directory (check the [installation](https://github.com/zsh-users/antigen#installation) steps for more details):
 
 ```sh
 curl -L git.io/antigen > ~/.antigen.zsh
@@ -79,10 +60,8 @@ antigen apply
 ```
 
 This file will be automatically sourced.
-</details>
 
-<details>
-<summary>Zsh + Power Level 10k</summary>
+<strong>Zsh + Power Level 10k</strong>
 
 You can use [Power Level 10k](https://github.com/romkatv/powerlevel10k) as your Zsh theme by installing it and creating a custom file, e.g., `<dotfiles_dir>/config/zsh/custom/p10k.zsh`, with the following content:
 
@@ -96,10 +75,8 @@ source /usr/share/zsh-theme-powerlevel10k/powerlevel10k.zsh-theme
 ```
 
 This file will be automatically sourced.
-</details>
 
-<details>
-<summary>Zsh + Oh My Zsh</summary>
+<strong>Zsh + Oh My Zsh</strong>
 
 To customize your dotfiles setup to use Oh My Zsh, you can follow these steps:
 
@@ -127,4 +104,3 @@ Make sure to replace `/your/oh-my-zsh/path` with the actual path to your Oh My Z
 With these steps, you can easily integrate Oh My Zsh into your dotfiles setup and take advantage of its powerful features and community-driven plugins and themes.
 
 Feel free to explore the Oh My Zsh documentation and customize your shell experience to suit your needs and preferences. Happy customizing! ✨🚀
-```
