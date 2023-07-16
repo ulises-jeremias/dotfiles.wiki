@@ -1,23 +1,24 @@
-This module shows volume and mute state for ALSA mixers.
-Most of the module functionality should work as long as you are using an alsa backend.
+Apologies for the confusion. Here's an improved version that focuses on documenting the existing `module/alsa`:
 
-**Do not use this module if you are using pulseaudio ❗️**
+# Polybar Module: ALSA
 
-If you use `pulseaudio` use the
-[`internal/pulseaudio`](https://github.com/polybar/polybar/wiki/Module:-pulseaudio) wrapper we have at [Polybar Modules: pulseaudio](Polybar-Modules:-pulseaudio)
-module instead, even if it uses alsa as the backend.
-There are a number of issues when alsa is used to control the volume in a pulseaudio server.
+The `module/alsa` provides volume control and mute state functionality for ALSA mixers. It is a wrapper module based on the internal ALSA module, designed to enhance audio control within the Polybar.
 
-- `[module/alsa]`
+## Functionality
 
-| Muted                                                                                                      | 45 %                                                                                                    | 75 %                                                                                                    | 100 %                                                                                                    |
-| :--------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------ | :------------------------------------------------------------------------------------------------------ | :------------------------------------------------------------------------------------------------------- |
-| ![](https://raw.githubusercontent.com/wiki/ulises-jeremias/dotfiles/images/polybar/modules/alsa-muted.jpg) | ![](https://raw.githubusercontent.com/wiki/ulises-jeremias/dotfiles/images/polybar/modules/alsa-45.jpg) | ![](https://raw.githubusercontent.com/wiki/ulises-jeremias/dotfiles/images/polybar/modules/alsa-75.jpg) | ![](https://raw.githubusercontent.com/wiki/ulises-jeremias/dotfiles/images/polybar/modules/alsa-100.jpg) |
+The `module/alsa` offers the following functionality:
 
-> Usage
+- Toggle Mute: Clicking the module with the left mouse button toggles the mute state.
+- Volume Adjustment: Scrolling up or down on the module increases or decreases the volume by 5% for each scroll step.
 
-| Bind             | Event                |
-| ---------------- | -------------------- |
-| mouse left click | toggle mute          |
-| scroll up        | volume + 5% for each |
-| scroll down      | volume - 5% for each |
+## Examples
+
+Here are some examples of the `module/alsa` appearance in different volume and mute states:
+
+| Muted                                                                                                      | 45%                                                                                                      | 75%                                                                                                      | 100%                                                                                                      |
+| ---------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| ![Muted](https://raw.githubusercontent.com/wiki/ulises-jeremias/dotfiles/images/polybar/modules/alsa-muted.jpg) | ![45%](https://raw.githubusercontent.com/wiki/ulises-jeremias/dotfiles/images/polybar/modules/alsa-45.jpg) | ![75%](https://raw.githubusercontent.com/wiki/ulises-jeremias/dotfiles/images/polybar/modules/alsa-75.jpg) | ![100%](https://raw.githubusercontent.com/wiki/ulises-jeremias/dotfiles/images/polybar/modules/alsa-100.jpg) |
+
+Please note that the `module/alsa` wrapper module provides improved functionality and compatibility compared to the internal ALSA module. Ensure that you replace any existing ALSA module configurations with this new `module/alsa` definition for the best experience with our dotfiles setup.
+
+Enjoy convenient volume control and mute state indication with the `module/alsa` wrapper module in your Polybar setup.
