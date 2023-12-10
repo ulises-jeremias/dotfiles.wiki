@@ -1,5 +1,3 @@
-# Dotfiles Contribution Guide
-
 Thank you for considering contributing to Dotfiles! We appreciate your interest in improving the project. To ensure a smooth and collaborative contribution process, please review the following guidelines.
 
 ## Communication

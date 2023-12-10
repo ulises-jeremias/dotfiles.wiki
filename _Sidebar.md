@@ -1,8 +1,8 @@
-- 🏠 [Home](Home)
-- 💥 [Dots Scripts](Dots-Scripts)
-- 📁 [Dots Backup](Dots-Backup)
-- 🎨 [Customization](Customization)
-  - 🪟 [Window Managers](Window-Managers)
+- [🏠 Home](Home)
+- [💥 Dots Scripts Utility](Dots-Scripts)
+- [📁 Dots Backup Tool](Dots-Backup)
+- [🎨 Customization](Customization)
+  - [🪟 Window Manager](Window-Managers)
     - [XFCE 4](Xfce4)
     - [i3 WM](i3)
       - [Autostart Applications](i3#autostart-applications)
@@ -36,6 +36,6 @@
       - Zsh + Antigen
       - Zsh + Power Level 10k
       - Zsh + Oh My Zsh
-- ⏏️ [Dots Eject](Dots-Eject)
-- 💯 [Contributing](CONTRIBUTING)
-- 🧪 [Testing](Testing)
+- [⏏️ Dots Eject](Dots-Eject)
+- [💯 Contributing](CONTRIBUTING)
+- [🧪 Testing](Testing)

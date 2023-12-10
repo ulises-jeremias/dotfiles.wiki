@@ -1,5 +1,3 @@
-# Polybar Customization
-
 🎨 Polybar is a highly customizable status bar that provides a sleek and elegant way to display system information, such as date and time, CPU usage, memory usage, and more. It offers a wide range of configuration options, allowing you to create a personalized and visually appealing status bar.
 
 ## Why Polybar?

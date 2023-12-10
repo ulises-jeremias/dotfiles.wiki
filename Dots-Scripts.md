@@ -1,5 +1,3 @@
-# Dotfiles Scripts Utility
-
 In the dotfiles installation process, various scripts are added for configuring applications and modules. While these scripts are primarily used for module configuration, they can also be used independently. To simplify the management of these scripts, we provide the `dots-scripts` utility.
 
 The `dots-scripts` utility provides a convenient way to manage and execute these scripts. You can explore their functionalities and customize them as needed.

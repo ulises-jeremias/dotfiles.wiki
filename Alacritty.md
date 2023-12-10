@@ -1,5 +1,3 @@
-# Alacritty Customization
-
 [Alacritty](https://github.com/alacritty/alacritty) is a blazing-fast, GPU-accelerated terminal emulator that offers a highly customizable and efficient terminal experience. It is designed to be simple yet powerful, providing exceptional performance while consuming minimal system resources.
 
 When you install the dotfiles for Alacritty, you gain access to a comprehensive collection of themes from the [alacritty-theme](https://github.com/eendroroy/alacritty-theme) repository. These themes are located in the directory `~/.config/alacritty/themes`, which is a symbolic link to the `<dotfiles_dir>/config/alacritty/alacritty-theme/themes` directory.

@@ -1,5 +1,3 @@
-# XFCE4 Customization
-
 XFCE4 is a versatile and lightweight desktop environment that comes with a set of default configurations. In the dotfiles installation, XFCE4 configurations are located at `~/.config/xfce4`, which is a symlink to the directory `<dotfiles_dir>/config/xfce4`. You have the freedom to customize XFCE4 according to your preferences.
 
 ## Global Configurations

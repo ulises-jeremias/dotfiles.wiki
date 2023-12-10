@@ -1,5 +1,3 @@
-# Window Manager Customization
-
 🖌️ You can customize the installed window managers, including i3, Openbox, and XFCE4, to suit your preferences and workflow. Here's how you can customize each of them:
 
 ## i3 Window Manager
