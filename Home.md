@@ -1,7 +1,7 @@
 <div align="center">
   <h1>🚀 Dotfiles Generator</h1>
   
-  [Docs](https://github.com/ulises-jeremias/dotfiles/wiki) |
+  [Docs](https://ulises-jeremias.github.io/dotfiles/) |
   [Changelog](#) |
   [Contributing](https://github.com/ulises-jeremias/dotfiles/blob/master/.github/CONTRIBUTING.md)
   
@@ -28,13 +28,6 @@ Here are some key features of the Dotfiles Generator:
 - **Compositor**: 🍧 Enhance your desktop's visual appeal with Picom, a compositor for achieving eye-catching effects.
 - **File Manager**: 🃏 Thunar, a versatile file manager, allows you to navigate your file system with ease.
 - and many more!
-
-<img alt="Dotfiles Screen Overview" src="https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/screen-2.jpg" />
-<img alt="Nord Two Lines" src="https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/screenshot-nord-two-lines.png" />
-<img alt="Launchpad" src="https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/screenshot-launchpad.png" />
-<img alt="Spotlight Dark" src="https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/screenshot-spotlight-dark.png" />
-<img alt="Dotfiles Overview" src="https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/demo.gif" />
-<img alt="i3 with alacritty" src="https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/nvim.png" />
 
 [licensebadge]: https://img.shields.io/badge/License-MIT-blue.svg
 [licenseurl]: https://github.com/ulises-jeremias/dotfiles/blob/master/LICENSE
