@@ -15,8 +15,6 @@
 
 </div>
 
-<div align="justify">
-
 The Dotfiles Generator is a powerful tool that allows you to quickly configure different window managers in multiple operating systems. Whether you are looking for a Linux rice reference or want to replicate my personal configuration, this tool provides an efficient and streamlined process.
 
 Here are some key features of the Dotfiles Generator:
@@ -37,8 +35,6 @@ Here are some key features of the Dotfiles Generator:
 <img alt="Spotlight Dark" src="https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/screenshot-spotlight-dark.png" />
 <img alt="Dotfiles Overview" src="https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/demo.gif" />
 <img alt="i3 with alacritty" src="https://raw.githubusercontent.com/ulises-jeremias/dotfiles/master/static/nvim.png" />
-
-</div>
 
 [licensebadge]: https://img.shields.io/badge/License-MIT-blue.svg
 [licenseurl]: https://github.com/ulises-jeremias/dotfiles/blob/master/LICENSE
